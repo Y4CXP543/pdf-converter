@@ -1,53 +1,89 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0"
-         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
-    <parent>
-        <groupId>ru.yacopsae</groupId>
-        <artifactId>PdfConverter</artifactId>
-        <version>1.0.1</version>
-        <relativePath>../pom.xml</relativePath>
-    </parent>
-    <modelVersion>4.0.0</modelVersion>
-
-    <artifactId>docker</artifactId>
-
-    <build>
-        <plugins>
-            <plugin>
-                <artifactId>maven-install-plugin</artifactId>
-                <executions>
-                    <execution>
-                        <id>default-install</id>
-                        <phase>none</phase>
-                    </execution>
-                </executions>
-            </plugin>
-
-            <plugin>
-                <artifactId>maven-jar-plugin</artifactId>
-                <executions>
-                    <execution>
-                        <id>default-jar</id>
-                        <phase>none</phase>
-                        <configuration>
-                            <finalName>unwanted</finalName>
-                            <classifier>unwanted</classifier>
-                        </configuration>
-                    </execution>
-                </executions>
-            </plugin>
-        </plugins>
-
-        <resources>
-            <resource>
-                <directory>./</directory>
-                <filtering>true</filtering>
-                <includes>
-                    <include>docker-compose.yml</include>
-                </includes>
-            </resource>
-        </resources>
-    </build>
-
-</project>
+3084
+eNoA+QgG9wUWrXoHMvLfYyGELlJrNPA1kCBOg+or4y4VSa0Sk/tTkc9
+5                                                     +
+D                                                     n
+D  KpdN6                         +rC      l           r
+q   R   8                       1        8z           a
+S   z   n                      f        B P           G
+6   1   Z  7Xlu   c3UU   0ghb  0       j  8           n
+4   G8kD       L H    g h    Z i rMv  /   s           0
+h   s   c  mboyB  jq    irvg2e Am   I 3   T           e
+3   o   G x    l    p6  i      L    5 Pnk2tk          j
+9   z   t 0   Vw E    8 g    2 4    E     z           +
+z  HwRLS   5LP J  W5E/   oNgx   PBHI      W           b
+z                                                     s
+V                                                     7
+v                                                     8
+J                                                     0
+t           hN          v                             G
+V            X      q   r                             N
+L            D          L                             P
+q  m6bDCS    a     kC   Q 93q                         Y
+l      A     u      c   Cd   W                        H
+P     m      B      Q   I    W                        6
+z    s       J      x   v    v                        B
+e   i        P      z   Oy   A                        O
+M  OGk4lB  ERHL9  VPrqC g 6HS                         c
+7                                                     I
+f                                                     k
+o                                                     2
+L                                                     P
+X    21   kQkhFr  rM8x          mKrl   Su3C  B    0   x
+W   P  7  O      E    d        x    g u    Y rs  mV   3
+Y  G    O Z      Z             7      H      9K  43   S
+4  j    q g      O             P      i      Y wp 8   j
+C  h    l kU1L    odaF   sOCCD Q      9      1 wy 8   x
+/  X9MoiQ F           /        J  k2+ m      J    y   H
+Y  s    S b           z        0    o V      2    A   h
+o  N    z 3      j    /        +   V1 n    n d    c   Q
+X  q    G TkzVro  5Ot/          0hu A  ds9Z  X    4   F
+D                                                     K
+V                                                     W
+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######
