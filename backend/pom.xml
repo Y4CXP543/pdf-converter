@@ -1,1 +1,265 @@
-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
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <groupId>ru.yacopsae</groupId>
+        <artifactId>PdfConverter</artifactId>
+        <version>1.0.1</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+
+    <artifactId>backend</artifactId>
+
+    <properties>
+        <aspectj.version>1.9.22.1</aspectj.version>
+    </properties>
+
+    <repositories>
+        <repository>
+            <id>GroupDocsJavaAPI</id>
+            <name>GroupDocs Java API</name>
+            <url>https://maven.openkm.com/</url>
+        </repository>
+    </repositories>
+
+    <dependencies>
+        <!-- SPRING BOOT -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework</groupId>
+            <artifactId>spring-websocket</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.cloud</groupId>
+            <artifactId>spring-cloud-starter-config</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-configuration-processor</artifactId>
+            <optional>true</optional>
+        </dependency>
+
+        <!-- JNI -->
+        <dependency>
+            <groupId>ru.yacopsae</groupId>
+            <artifactId>jni</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+
+        <!-- GRPC -->
+        <dependency>
+            <groupId>io.grpc</groupId>
+            <artifactId>grpc-stub</artifactId>
+            <version>${grpc.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>ru.yacopsae</groupId>
+            <artifactId>spring-grpc</artifactId>
+            <version>0.0.3</version>
+        </dependency>
+        <dependency>
+            <groupId>ru.yacopsae</groupId>
+            <artifactId>fileshare-grpc</artifactId>
+            <version>0.0.1</version>
+        </dependency>
+        <dependency>
+            <groupId>ru.yacopsae</groupId>
+            <artifactId>converter-grpc</artifactId>
+            <version>0.0.1</version>
+        </dependency>
+
+        <!-- AspectJ -->
+        <dependency>
+            <groupId>org.aspectj</groupId>
+            <artifactId>aspectjweaver</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.aspectj</groupId>
+            <artifactId>aspectjrt</artifactId>
+        </dependency>
+
+        <!-- MONITORING -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-actuator</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>io.micrometer</groupId>
+            <artifactId>micrometer-registry-prometheus</artifactId>
+            <scope>runtime</scope>
+        </dependency>
+
+        <!-- logs -->
+        <dependency>
+            <groupId>ch.qos.logback</groupId>
+            <artifactId>logback-classic</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.github.loki4j</groupId>
+            <artifactId>loki-logback-appender</artifactId>
+            <version>1.5.1</version>
+        </dependency>
+
+        <!-- UTILITY -->
+        <dependency>
+            <groupId>com.github.librepdf</groupId>
+            <artifactId>openpdf</artifactId>
+            <version>1.3.11</version>
+        </dependency>
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <scope>compile</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.commons</groupId>
+            <artifactId>commons-lang3</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>nl.siegmann.epublib</groupId>
+            <artifactId>epublib-core</artifactId>
+            <version>3.1</version>
+        </dependency>
+
+
+
+        <!-- TESTS -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+        </dependency>
+
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+            </plugin>
+
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <id>default-compile</id>
+                        <phase>none</phase>
+                    </execution>
+                    <execution>
+                        <id>default-testCompile</id>
+                        <phase>none</phase>
+                    </execution>
+                </executions>
+            </plugin>
+
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <configuration>
+                    <argLine>-javaagent:${project.build.directory}/aspectj/aspectjweaver-${aspectj.version}.jar</argLine>
+                </configuration>
+            </plugin>
+
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-dependency-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <id>copy</id>
+                        <phase>initialize</phase>
+                        <goals>
+                            <goal>copy</goal>
+                        </goals>
+                    </execution>
+                </executions>
+                <configuration>
+                    <artifactItems>
+                        <artifactItem>
+                            <groupId>org.aspectj</groupId>
+                            <artifactId>aspectjweaver</artifactId>
+                            <version>${aspectj.version}</version>
+                            <type>jar</type>
+                            <overWrite>false</overWrite>
+                            <outputDirectory>${project.build.directory}/aspectj</outputDirectory>
+                        </artifactItem>
+                    </artifactItems>
+                </configuration>
+            </plugin>
+
+            <plugin>
+                <groupId>org.projectlombok</groupId>
+                <artifactId>lombok-maven-plugin</artifactId>
+                <version>1.18.20.0</version>
+                <configuration>
+                    <sourceDirectory>${project.build.sourceDirectory}</sourceDirectory>
+                    <outputDirectory>${project.build.directory}/delombok</outputDirectory>
+                </configuration>
+                <executions>
+                    <execution>
+                        <id>generate-sources</id>
+                        <phase>generate-sources</phase>
+                        <goals>
+                            <goal>delombok</goal>
+                        </goals>
+                    </execution>
+                    <execution>
+                        <id>generate-test-sources</id>
+                        <phase>generate-test-sources</phase>
+                        <goals>
+                            <goal>delombok</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>aspectj-maven-plugin</artifactId>
+                <version>1.15.0</version>
+                <configuration>
+                    <detail>true</detail>
+                    <complianceLevel>${maven.compiler.source}</complianceLevel>
+                    <source>${maven.compiler.source}</source>
+                    <target>${maven.compiler.target}</target>
+                    <showWeaveInfo>true</showWeaveInfo>
+                    <verbose>true</verbose>
+<!--                    <additionalCompilerArgs>
+                        <arg>-processor lombok.launch.AnnotationProcessorHider$AnnotationProcessor</arg>
+                    </additionalCompilerArgs>-->
+                    <Xlint>ignore</Xlint>
+                    <encoding>UTF-8</encoding>
+                    <sources>
+                        <source>
+                            <basedir>${project.build.directory}/delombok</basedir>
+                            <includes>
+                                <include>**/*.java</include>
+                            </includes>
+                        </source>
+                    </sources>
+                    <forceAjcCompile>true</forceAjcCompile>
+                </configuration>
+                <executions>
+                    <execution>
+                        <goals>
+                            <goal>compile</goal>
+                            <goal>test-compile</goal>
+                        </goals>
+                    </execution>
+                </executions>
+                <dependencies>
+                    <dependency>
+                        <groupId>org.aspectj</groupId>
+                        <artifactId>aspectjtools</artifactId>
+                        <version>${aspectj.version}</version>
+                    </dependency>
+                </dependencies>
+            </plugin>
+        </plugins>
+    </build>
+</project>
